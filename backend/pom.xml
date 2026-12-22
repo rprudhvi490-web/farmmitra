@@ -84,18 +84,6 @@
             <version>8.10.1</version>
         </dependency>
 
-        <!-- WebFlux (WebClient for SMS REST calls) -->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-webflux</artifactId>
-        </dependency>
-
-        <!-- AWS SNS (OTP SMS delivery) -->
-        <dependency>
-            <groupId>software.amazon.awssdk</groupId>
-            <artifactId>sns</artifactId>
-            <version>2.25.60</version>
-        </dependency>
 
         <!-- Lombok -->
         <dependency>
